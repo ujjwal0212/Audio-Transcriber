@@ -1,0 +1,13 @@
+# Secrets
+.env
+application.properties
+
+# Java
+target/
+
+# Node
+node_modules/
+
+# IDE
+.idea/
+.vscode/
